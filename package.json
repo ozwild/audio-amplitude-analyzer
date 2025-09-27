@@ -1,0 +1,10 @@
+{
+  "name": "audio-amplitude-analyzer",
+  "version": "1.0.0",
+  "author": "Oskar Wild (ozwildgt@outlook.com)",
+  "main": "analyzer.js",
+  "license": "MIT",
+  "dependencies": {
+    "wav-decoder": "^1.3.0"
+  }
+}
